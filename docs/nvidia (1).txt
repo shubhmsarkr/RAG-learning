@@ -1,0 +1,27 @@
+Nvidia
+
+Overview
+Nvidia Corporation is an American multinational technology company known worldwide for designing graphics processing units (GPUs), application programming interfaces (APIs) for data science and high-performance computing, system-on-a-chip (SoC) units, and full-stack hardware and software platforms for artificial intelligence (AI). Originally focused on 3D graphics for PC gaming, Nvidia transformed into a foundational infrastructure provider for modern data centers, deep learning, scientific simulation, robotics, and autonomous vehicles.
+
+History and Founding
+Nvidia was founded on April 5, 1993, by Jensen Huang, Chris Malachowsky, and Curtis Priem in California. Co-founder Jensen Huang led the company as president and CEO from its founding. After early architectural experiments in 3D rendering, Nvidia achieved commercial stability with the RIVA 128 graphics chip in 1997.
+
+The company held its initial public offering (IPO) on January 22, 1999, listing on the Nasdaq under the ticker symbol NVDA. Later that year, Nvidia released the GeForce 256, marketing it as the world's first "GPU"—a single-chip processor with integrated transform, lighting, triangle setup/clipping, and rendering engines designed to offload complex 3D graphics from the CPU. In 2000, Nvidia won the contract to supply graphics hardware for Microsoft's original Xbox console.
+
+CUDA and the Deep Learning Shift
+A defining milestone in Nvidia's history came in 2006 with the launch of CUDA (Compute Unified Device Architecture), a parallel computing platform and programming model allowing developers to run general-purpose scientific and mathematical workloads directly on Nvidia GPUs. This investment enabled researchers to harness thousands of parallel cores for matrix multiplication and numerical computing.
+
+In 2012, the deep neural network AlexNet—trained on Nvidia GPUs—dramatically outperformed competing approaches in the ImageNet image-recognition competition, catalyzing widespread adoption of GPU acceleration across academic and industrial AI research. Nvidia subsequently built out its AI software stack with libraries such as cuDNN and TensorRT, turning CUDA into a deeply entrenched developer ecosystem.
+
+Headquarters and Business Model
+Nvidia is headquartered in Santa Clara, California, United States. Operating as a fabless semiconductor designer, Nvidia designs chips and software platforms while relying on external semiconductor foundries—most notably Taiwan Semiconductor Manufacturing Company (TSMC)—to fabricate its silicon.
+
+Core Products and Platforms
+- GeForce Gaming GPUs: Consumer graphics cards serving PC gamers and digital creators, featuring real-time hardware ray tracing and AI-powered upscaling (DLSS) introduced with the RTX brand in 2018.
+- Data Center GPUs and AI Systems: Purpose-built accelerators and turnkey DGX supercomputing systems powering large-scale AI training, inference, and cloud computing. Notable data center architectures include Volta, Turing, Ampere (A100, 2020), Hopper (H100, 2022), and Blackwell (announced March 2024).
+- Networking: High-speed InfiniBand and Ethernet networking hardware and interconnects designed to link thousands of GPUs into unified AI clusters, strengthened by the 2020 acquisition of Mellanox Technologies.
+- Professional Visualization and Simulation: Workstation GPUs and Nvidia Omniverse, a platform for collaborative 3D design, industrial digital twins, and robotics simulation.
+- Edge AI and Automotive: The Tegra and Jetson families of low-power SoCs for embedded devices and robotics, along with Nvidia Drive, an end-to-end hardware and software platform for automated driving systems.
+
+Acquisitions and Market Milestones
+Nvidia acquired key intellectual property and assets from rival 3dfx Interactive in 2000 and completed its acquisition of Israeli networking company Mellanox Technologies in April 2020 for approximately $6.9 billion. A proposed $40 billion acquisition of chip designer Arm Limited, announced in September 2020, was terminated in February 2022 following regulatory scrutiny. Driven by surging global demand for generative AI infrastructure, Nvidia surpassed $1 trillion in market capitalization in May 2023 and reached $3 trillion in June 2024.

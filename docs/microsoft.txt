@@ -1,0 +1,28 @@
+Microsoft
+
+Overview
+Microsoft Corporation is an American multinational technology corporation that develops, licenses, and sells computer software, cloud computing services, consumer electronics, personal computers, video games, and artificial intelligence solutions. Alongside Alphabet, Amazon, Apple, and Meta, Microsoft is considered one of the core Big Tech companies that have shaped modern personal computing, enterprise software, and cloud infrastructure.
+
+History and Founding
+Microsoft was founded on April 4, 1975, by Bill Gates and Paul Allen in Albuquerque, New Mexico, with the initial goal of developing and selling BASIC interpreters for the Altair 8800 microcomputer. In 1979, the company relocated to Bellevue, Washington, before moving in 1986 to its permanent corporate campus in Redmond, Washington.
+
+Microsoft rose to prominence in the personal computer market in the early 1980s through its disk operating system, MS-DOS, which was licensed to IBM for the IBM PC released in 1981. In November 1985, Microsoft released Windows 1.0, a graphical operating environment for MS-DOS. The company completed its initial public offering (IPO) on March 13, 1986, on the Nasdaq stock exchange.
+
+Leadership Evolution
+Bill Gates served as Microsoft's first CEO from 1975 until 2000, overseeing the global expansion of Windows and Microsoft Office. Steve Ballmer succeeded Gates as CEO from 2000 to 2014, launching the Xbox gaming division and introducing Windows Azure. In February 2014, Satya Nadella was appointed CEO, steering Microsoft toward a "cloud-first, mobile-first" strategy, embracing open-source software and cross-platform development, and making major strategic investments in artificial intelligence.
+
+Headquarters
+Microsoft is headquartered at the Microsoft Campus in Redmond, Washington, United States, and maintains research labs (Microsoft Research), sales offices, and Azure cloud data centers around the globe.
+
+Core Products and Services
+- Windows Operating System: Windows powers a major share of desktop and laptop computers worldwide, with milestone releases including Windows 95, Windows XP, Windows 7, Windows 10, and Windows 11.
+- Productivity and Collaboration: Microsoft Office—introduced in the late 1980s and 1990s with core applications Word, Excel, PowerPoint, and Outlook—evolved into the subscription-based cloud suite Microsoft 365. Microsoft Teams, launched in 2017, serves as a major enterprise messaging and video-conferencing hub.
+- Cloud Computing: Launched commercially in February 2010 as Windows Azure and renamed Microsoft Azure in 2014, Microsoft's cloud platform provides compute, storage, databases, networking, developer tools, and enterprise AI infrastructure.
+- Developer Tools: Microsoft supports software developers through Visual Studio, Visual Studio Code (released 2015), TypeScript, .NET, and GitHub, the world's largest code-hosting platform acquired by Microsoft in 2018.
+- Hardware and Consumer Services: Microsoft designs the Surface line of laptops and tablets, operates the Bing search engine and Microsoft Edge web browser, and runs the professional social networking platform LinkedIn.
+- Gaming: Microsoft Gaming launched the original Xbox console in 2001, followed by Xbox 360, Xbox One, and Xbox Series X/S. The division also manages the Xbox Game Pass subscription service and first-party studios including Xbox Game Studios, Bethesda Softworks, and Activision Blizzard.
+
+Artificial Intelligence and Acquisitions
+Starting with an initial $1 billion investment in 2019 and an expanded multi-year partnership announced in January 2023, Microsoft established a close strategic partnership with OpenAI, hosting OpenAI models on Azure supercomputing infrastructure and integrating generative AI across its products under the Microsoft Copilot brand (introduced in 2023).
+
+Major historical acquisitions include Visio Corporation (2000), Skype Technologies (2011), Mojang Studios, maker of Minecraft (2014), LinkedIn (2016 for $26.2 billion), GitHub (2018 for $7.5 billion), ZeniMax Media / Bethesda Softworks (2021 for $7.5 billion), healthcare AI firm Nuance Communications (completed 2022), and Activision Blizzard (completed October 2023 for approximately $68.7 billion).

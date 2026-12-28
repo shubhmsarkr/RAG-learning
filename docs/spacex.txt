@@ -1,0 +1,27 @@
+SpaceX
+
+Overview
+Space Exploration Technologies Corp., commonly known as SpaceX, is an American aerospace manufacturer, launch service provider, and satellite communications company. Founded to lower the cost of orbital launch and enable long-term human exploration beyond Earth, SpaceX pioneered the operational reuse of orbital-class rocket boosters and operates the world's largest low-Earth orbit (LEO) satellite internet constellation.
+
+History and Founding
+SpaceX was founded on March 14, 2002, by entrepreneur Elon Musk. Motivated by the high expense of traditional expendable rockets, the company adopted a vertically integrated engineering model—designing and manufacturing the vast majority of its engines, avionics, structures, and software in-house while emphasizing rapid iterative testing.
+
+SpaceX's first rocket, Falcon 1, suffered three consecutive launch failures between 2006 and 2008 before successfully reaching Earth orbit on September 28, 2008, becoming the first privately developed liquid-fueled rocket to achieve orbit. That milestone helped secure crucial NASA cargo contracts that stabilized the company's early finances.
+
+Headquarters and Facilities
+SpaceX historically operated its headquarters and primary Falcon manufacturing plant in Hawthorne, California. In 2024, the company announced plans to move its headquarters to Starbase in Boca Chica, Texas, where it manufactures, tests, and launches the Starship system. Additional key facilities include a rocket engine testing site in McGregor, Texas, satellite manufacturing operations in Redmond, Washington, and launch pads in Florida (Cape Canaveral Space Force Station and Kennedy Space Center) and California (Vandenberg Space Force Base).
+
+Rockets and Spacecraft
+- Falcon 9: A partially reusable two-stage medium-lift launch vehicle that debuted on June 4, 2010. On December 21, 2015, SpaceX completed the first vertical landing of an orbital-class rocket booster on land, followed by its first drone-ship landing in April 2016 and the first reflight of a previously flown orbital booster on March 30, 2017.
+- Falcon Heavy: A partially reusable super heavy-lift rocket consisting of three modified Falcon 9 first-stage cores strapped together. Its maiden flight on February 6, 2018, featured synchronized twin side-booster landings and carried a Tesla Roadster into a heliocentric orbit.
+- Dragon and Crew Dragon: The Dragon 1 cargo spacecraft became the first commercial vehicle to berth with the International Space Station (ISS) in May 2012. Its successor, Crew Dragon (Dragon 2), completed the Demo-2 mission starting May 30, 2020, restoring crewed orbital launches from U.S. soil under NASA's Commercial Crew Program. Dragon also supported private missions including Inspiration4 (September 2021), the first all-civilian orbital flight, and Polaris Dawn (September 2024), which conducted the first private commercial spacewalk.
+- Starship and Super Heavy: A fully reusable, stainless-steel super heavy-lift launch system designed to carry cargo and crew to Earth orbit, the Moon, and Mars. Powered by methane-fueled Raptor engines, the system began integrated flight tests in April 2023. During Flight 5 on October 13, 2024, the Super Heavy booster successfully returned to its launch pad and was caught midair by mechanical arms on the launch tower. NASA selected a lunar variant of Starship as the Human Landing System for the Artemis III mission.
+
+Rocket Engines
+SpaceX develops multiple families of rocket engines:
+- Merlin: Uses refined kerosene (RP-1) and liquid oxygen (LOX) to power Falcon 9 and Falcon Heavy.
+- Draco and SuperDraco: Hypergolic thrusters used on Dragon spacecraft for orbital maneuvering and launch abort safety.
+- Raptor: A full-flow staged combustion engine burning liquid methane and liquid oxygen, engineered for high thrust and rapid reusability on Starship and Super Heavy.
+
+Starlink Satellite Network
+Starlink is SpaceX's global broadband internet constellation deployed in low-Earth orbit to deliver low-latency connectivity, especially to rural, underserved, and maritime regions. After launching its first operational batch of 60 satellites in May 2019, SpaceX rapidly expanded the network using Falcon 9 launches. The company has also developed direct-to-cell satellite capabilities and a dedicated government-focused variant called Starshield.
