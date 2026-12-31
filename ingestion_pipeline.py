@@ -20,9 +20,10 @@ def load_documents(docs_path="docs"):
 
     #Load all the .txt files from docs directory
     loader = DirectoryLoader(
-        path = docs_path,           # provide docs path
+        path = docs_path,           # provide docs path                                  
         glob ="*.txt",              # telling to look only look fr txt files
-        loader_cls = TextLoader     # to laod the textfiles  eg. pdfloader, websiteloader
+        loader_cls = TextLoader  ,   # to laod the textfiles  eg. pdfloader, websiteloader
+        loader_kwargs={"encoding": "utf-8"},
     )
 
     documents = loader.load()  #invoke the load method  now the documents has list of all 5 txt companies

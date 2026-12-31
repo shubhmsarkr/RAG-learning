@@ -16,9 +16,9 @@ db = Chroma(
     collection_metadata = {"hnsw:space": "cosine"}
 )
 
-query = "Who founded Microsoft, on what date and in which city was it founded, and who is Jensen Huang? Who is Elon Musk and do you know what is BackRub? if yes please explain BackRub "
+search_question = "Who founded Microsoft, on what date and in which city was it founded, and who is Jensen Huang? Who is Elon Musk and do you know what is BackRub? if yes please explain BackRub "
 
-retriever = db.as_retriever(search_type="mmr", search_kwargs={"k":8  , "fetch_k": 20, "lambda_mult": 0.3}) #the retriever is going to retrieve the top 3 chunks with the highest similarity scores the users query embedding
+retriever = db.as_retriever(search_type="mmr", search_kwargs={"k":8  , "fetch_k": 20, "lambda_mult": 1}) #the retriever is going to retrieve the top 3 chunks with the highest similarity scores the users query embedding
 #OR
 # retriever = db.as_retriever(
 #     search_type="similarity_score_threshold",
@@ -28,9 +28,9 @@ retriever = db.as_retriever(search_type="mmr", search_kwargs={"k":8  , "fetch_k"
 #     }
 # )
 
-relevant_docs = retriever.invoke(query) #invoke the retriever
+relevant_docs = retriever.invoke(search_question) #invoke the retriever
 
-print(f"User Query: {query}")
+print(f"User Query: {search_question}")
 #Display results
 print("___Context___")
 for i, doc in enumerate(relevant_docs, 1):
@@ -40,13 +40,12 @@ for i, doc in enumerate(relevant_docs, 1):
 #Synthetic Questions:
 
 #Combine the query and the relevant document contents:
-combined_input = f"""Based on the following documents, answer this question in a single, concise paragraph (no bullet points): {query}
+combined_input = f"""Based on the following documents, answer this question in a single, concise paragraph (no bullet points): {search_question}
 
 Documents:
-{chr(10).join([f"- {doc.page_content}" for doc in relevant_docs])}
+{chr(10).join([f"- [{doc.metadata.get('source', 'unknown')}] {doc.page_content}" for doc in relevant_docs])}
 
-Only use the information provided above. If part of the question is missing from the documents, briefly mention that at the end of the sentence.
-"""
+Only use facts supported by the documents above. Recognize clear equivalents (for example, "permanent corporate campus" for headquarters). Still report any company or detail that IS present, and separately note any specific part that is missing from the documents."""
 
 model = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite" )
 messages = [
